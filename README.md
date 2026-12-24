@@ -29,4 +29,11 @@ Pratite vremensku prognozu i vijesti iz ekonomije na Hrvatskom Kanalu.
 - [Ekonomija](https://hrvatskikanal.com/ekonomija)
 - [Vrijeme](https://hrvatskikanal.com/vrijeme)
 
+## Hrvatski Kanal Kalendar
 
+Kalendar Hrvatskog Kanala s pregledom vjerskih blagdana, obljetnica iz Domovinskog rata i važnih datuma iz povijesti Hrvata.
+
+- [Kalendar](https://hrvatskikanal.com/kalendar)
+- [Vjera](https://hrvatskikanal.com/kalendar/vjera#cover)
+- [Domovinski rat](https://hrvatskikanal.com/kalendar/domovinski-rat#cover)
+- [Povijest Hrvata](https://hrvatskikanal.com/kalendar/povijest-hrvata#cover)
