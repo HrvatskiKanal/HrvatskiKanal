@@ -43,3 +43,22 @@ Kalendar Hrvatskog Kanala s pregledom vjerskih blagdana, obljetnica iz Domovinsk
 Hrvatski Kanal neovisan je obiteljski projekt, bez državnih potpora i sponzora. Sadržaj i alati besplatni su i dostupni svima. Ako želite, rad možete dobrovoljno podržati, no to nije obveza, nego samo mogućnost za one koji to mogu i žele.
 
 [Podrška](https://hrvatskikanal.com/podrska)
+
+## Hrvatski Kanal Rubrike
+
+Hrvatski Kanal je hrvatski informativni portal koji objavljuje članke, videozapise, vodiče i tematske sadržaje o vjeri, medijima, politici, povijesti, geopolitici i Domovinskom ratu. Portal čitateljima nudi pregled aktualnih događanja, analize društvenih tema i sadržaje namijenjene informiranju javnosti u Hrvatskoj i hrvatskom iseljeništvu.
+
+- [Članci](https://hrvatskikanal.com/clanci)
+- [Video](https://hrvatskikanal.com/video)
+- [Rubrike](https://hrvatskikanal.com/rubrika)
+- [Vjera](https://hrvatskikanal.com/clanci/vjera)
+- [Mediji](https://hrvatskikanal.com/clanci/mediji)
+- [Politika](https://hrvatskikanal.com/clanci/politika)
+- [Povijest](https://hrvatskikanal.com/clanci/povijest)
+- [Geopolitika](https://hrvatskikanal.com/clanci/geopolitika)
+- [Domovinski rat](https://hrvatskikanal.com/clanci/domovinski-rat)
+- [Vodiči](https://hrvatskikanal.com/vodici)
+- [Partneri](https://hrvatskikanal.com/partnerski-programi)
+- [Kanali](https://hrvatskikanal.com/poveznice)
+- [O kanalu](https://hrvatskikanal.com/o-nama)
+- [Kontakt](https://hrvatskikanal.com/kontakt)
