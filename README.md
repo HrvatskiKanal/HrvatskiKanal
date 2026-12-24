@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hrvatski Kanal Studio
 
-<!--
-**HrvatskiKanal/HrvatskiKanal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+15 besplatnih alata izravno u pregledniku, bez naknade i skrivenih troškova. Profil studija Hrvatskog Kanala.
 
-Here are some ideas to get you started:
+Svi alati: [https://hrvatskikanal.com/alati](https://hrvatskikanal.com/alati)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Alati
+
+- [Brisanje pozadine](https://hrvatskikanal.com/brisanje-pozadine)
+- [Brojač teksta](https://hrvatskikanal.com/brojac-teksta)
+- [Čitač teksta](https://hrvatskikanal.com/citac-teksta)
+- [Hrvatski Kanal AI](https://hrvatskikanal.com/hrvatski-kanal-ai)
+- [Konverter slika](https://hrvatskikanal.com/konverter-slika)
+- [Okvir i sjena](https://hrvatskikanal.com/okvir-i-sjena)
+- [Optimizacija slika](https://hrvatskikanal.com/optimizacija-slika)
+- [Paleta boja](https://hrvatskikanal.com/paleta-boja)
+- [Preuzimanje videa](https://hrvatskikanal.com/preuzimanje-videa)
+- [QR kod generator](https://hrvatskikanal.com/qr-kod-generator)
+- [Slike u PDF](https://hrvatskikanal.com/slike-u-pdf)
+- [Spajanje slika](https://hrvatskikanal.com/spajanje-slika)
+- [Transkriptor](https://hrvatskikanal.com/transkriptor)
+- [Vodeni žig](https://hrvatskikanal.com/vodeni-zig)
+- [Zamućivanje pozadine](https://hrvatskikanal.com/zamucivanje-pozadine)
