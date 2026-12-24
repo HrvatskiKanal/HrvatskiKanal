@@ -37,3 +37,9 @@ Kalendar Hrvatskog Kanala s pregledom vjerskih blagdana, obljetnica iz Domovinsk
 - [Vjera](https://hrvatskikanal.com/kalendar/vjera#cover)
 - [Domovinski rat](https://hrvatskikanal.com/kalendar/domovinski-rat#cover)
 - [Povijest Hrvata](https://hrvatskikanal.com/kalendar/povijest-hrvata#cover)
+
+## Hrvatski Kanal Podrška
+
+Hrvatski Kanal neovisan je obiteljski projekt, bez državnih potpora i sponzora. Sadržaj i alati besplatni su i dostupni svima. Ako želite, rad možete dobrovoljno podržati, no to nije obveza, nego samo mogućnost za one koji to mogu i žele.
+
+[Podrška](https://hrvatskikanal.com/podrska)
