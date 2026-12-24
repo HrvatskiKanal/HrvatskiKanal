@@ -42,7 +42,7 @@ Kalendar Hrvatskog Kanala s pregledom vjerskih blagdana, obljetnica iz Domovinsk
 
 Hrvatski Kanal neovisan je obiteljski projekt, bez državnih potpora i sponzora. Sadržaj i alati besplatni su i dostupni svima. Ako želite, rad možete dobrovoljno podržati, no to nije obveza, nego samo mogućnost za one koji to mogu i žele.
 
-[Podrška](https://hrvatskikanal.com/podrska)
+- [Podrška](https://hrvatskikanal.com/podrska)
 
 ## Hrvatski Kanal Rubrike
 
