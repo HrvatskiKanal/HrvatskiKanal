@@ -21,3 +21,12 @@ Svi alati: [https://hrvatskikanal.com/alati](https://hrvatskikanal.com/alati)
 - [Transkriptor](https://hrvatskikanal.com/transkriptor)
 - [Vodeni žig](https://hrvatskikanal.com/vodeni-zig)
 - [Zamućivanje pozadine](https://hrvatskikanal.com/zamucivanje-pozadine)
+
+## Hrvatski Kanal: Vremenska prognoza i Ekonomija
+
+Pratite vremensku prognozu i vijesti iz ekonomije na Hrvatskom Kanalu.
+
+- [Ekonomija](https://hrvatskikanal.com/ekonomija)
+- [Vrijeme](https://hrvatskikanal.com/vrijeme)
+
+
